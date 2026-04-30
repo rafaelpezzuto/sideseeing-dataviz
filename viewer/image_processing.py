@@ -170,6 +170,8 @@ class Visualizer:
                             
                             color = self.data_manager.colors.get(cls, (0, 255, 0))
                             mask_pixels = m_np > 0
+                            # Aplica a cor da classe com opacidade total (255)
+                            # A transparência final é controlada pelo frontend (CSS/JS)
                             overlay[mask_pixels] = color + (255,)
                         except Exception as e:
                             print(f"Erro ao processar máscara {mpath}: {e}")
