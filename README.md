@@ -55,3 +55,8 @@ A aplicação pode ser configurada via variáveis de ambiente ou argumentos de l
 | `CSV_MASK` | Caminho(s) para o(s) CSV(s) de máscaras | `data/preds/sam3-sidewalk/detections.csv` |
 | `MASK_DIR` | Diretório(s) base das máscaras | `data/preds/sam3-sidewalk` |
 | `PORT` | Porta de execução | `5000` |
+
+## Telas
+
+<img width="2546" height="1404" alt="image" src="https://github.com/user-attachments/assets/9f8fd9a8-7683-4b0b-aa3b-d5a5dee75153" />
+
