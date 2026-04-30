@@ -46,7 +46,7 @@ Este projeto é uma ferramenta para visualização de frames de vídeo com sobre
 
 ## Configuração
 
-A aplicação pode ser configurada via variáveis de ambiente ou argumentos de linha de comando:
+A aplicação pode ser configurada via variáveis de ambiente ou argumentos de linha de comando. O repositório está organizado para facilitar o deploy e a extensão para novos modelos de segmentação.
 
 | Variável | Descrição | Padrão |
 |----------|-----------|---------|
