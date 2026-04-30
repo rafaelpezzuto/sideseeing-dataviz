@@ -10,3 +10,4 @@ thumbs/
 cache_vis/
 data/frames/thumbs/
 data/frames/cache_vis/
+.output.txt
