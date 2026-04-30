@@ -1,4 +1,4 @@
-# Dataviz - Visualizador de Detecções e Máscaras
+# Dataviz - Visualizador de Detecções e Máscaras (v1.0)
 
 Este projeto é uma ferramenta para visualização de frames de vídeo com sobreposição de bounding boxes e máscaras de segmentação, facilitando a inspeção de resultados de modelos de IA.
 
